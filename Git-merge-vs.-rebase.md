@@ -11,7 +11,7 @@
 git config --global --bool pull.rebase true
 ```
 
-## `push` 전 대화식 리베이스 하기
+## `push` 전에 대화식 리베이스 하기
 push 하기 전에는 매번 다음 명령을 실행도록 하자.
 ```sh
 git rebase -i @{u}
