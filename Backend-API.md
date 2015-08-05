@@ -1,10 +1,7 @@
-# Auth
+## Auth
 
-### 사용자 등록
-##### Verb
-POST
-##### URI
-/register
+#### 사용자 등록
+###### POST /register
 ##### Params
 ```json
 {
@@ -14,11 +11,8 @@ POST
 }
 ```
 
-### 로그인
-##### Verb
-POST
-##### URI
-/login
+#### 로그인
+###### POST /login
 ##### Params
 ```json
 {
@@ -27,11 +21,8 @@ POST
 }
 ```
 
-### 로그아웃
-##### Verb
-POST
-##### URI
-/logout
+#### 로그아웃
+###### POST /logout
 ##### Params
 ```json
 N/A
@@ -39,22 +30,16 @@ N/A
 
 # Room
 
-### 방 목록
-##### Verb
-GET
-##### URI
-/rooms
+#### 방 목록
+###### GET /rooms
 ##### Params
 ```json
 N/A
 ```
 
-### 방 생성
-##### Verb
-POST
-##### URI
-/rooms
-##### Params
+#### 방 생성
+##### POST /rooms
+#### Params
 ```json
 {
   "title": "",
@@ -63,21 +48,15 @@ POST
 }
 ```
 
-### 방 참가
-##### Verb
-POST
-##### URI
-/rooms/{roomid}/{userid}
+#### 방 참가
+###### POST /rooms/{roomid}/{userid}
 ##### Params
 ```json
 N/A
 ```
 
-### 방 나가기
-##### Verb
-DELETE
-##### URI
-/rooms/{roomid}/{userid}
+#### 방 나가기
+###### DELETE /rooms/{roomid}/{userid}
 ##### Params
 ```json
 N/A
