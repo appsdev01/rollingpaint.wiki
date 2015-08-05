@@ -72,9 +72,26 @@ N/A
 ##### Response Body
 ```
 { 
-  "id": 3, 
+  "id": 2, 
   "title": "New Playroom!", 
-  "status": "opened"
+  "status": "opened",
+  "owner": "edfab9de-17c2-49ef-99cb-abfc159a1224", 
+  "created": "2013-0411T00:32:29.673Z" 
+} 
+```
+
+### 방 조회
+##### GET /rooms/{roomid}
+##### Request Params
+```json
+N/A
+```
+##### Response Body
+```json
+{ 
+  "id": 2, 
+  "title": "Updated Room Name", 
+  "status": "playing"
   "owner": "edfab9de-17c2-49ef-99cb-abfc159a1224", 
   "created": "2013-0411T00:32:29.673Z" 
 } 
