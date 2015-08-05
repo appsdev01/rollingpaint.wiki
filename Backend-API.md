@@ -43,20 +43,15 @@ N/A
   "results": [
     { 
       "id": 1, 
-      "name": "First Room", 
-      "description": "RoomDescription", 
-      "lastActivity": "2013-04-11T00:32:29.673Z", 
-      "isClosed": false, 
+      "title": "First Room", 
+      "status": "opened", 
       "owner": "edfab9de-17c2-49ef-99cb-abfc159a1224", 
       "created": "2013-0411T00:32:29.673Z" 
-    }
-
+    },
     { 
       "id": 2, 
-      "name": "Updated Room Name", 
-      "description": "Updated Description", 
-      "lastActivity": "2013-04-11T00:32:29.673Z", 
-      "isClosed": false, 
+      "title": "Updated Room Name", 
+      "status": "playing"
       "owner": "edfab9de-17c2-49ef-99cb-abfc159a1224", 
       "created": "2013-0411T00:32:29.673Z" 
     } 
@@ -73,6 +68,16 @@ N/A
   "capacity": "",
   "owner": ""
 }
+```
+##### Response Body
+```
+{ 
+  "id": 3, 
+  "title": "New Playroom!", 
+  "status": "opened"
+  "owner": "edfab9de-17c2-49ef-99cb-abfc159a1224", 
+  "created": "2013-0411T00:32:29.673Z" 
+} 
 ```
 
 ### 방 참가
