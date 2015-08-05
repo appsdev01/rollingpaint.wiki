@@ -13,4 +13,4 @@
 | 방 목록      | GET      | /rooms         |                                                      |
 | 방 생성      | POST      | /rooms        | ```{title:"", capacity:""}```                        |
 | 방 참가      | POST      | /rooms/{roomid}/{userid} |                                           |
-
+| 방 퇴장      | DELETE    | /rooms/{roomid}/{userid} |                                           |
