@@ -51,7 +51,7 @@ N/A
     { 
       "id": 2, 
       "title": "Updated Room Name", 
-      "status": "playing"
+      "status": "playing",
       "owner": "edfab9de-17c2-49ef-99cb-abfc159a1224", 
       "created": "2013-0411T00:32:29.673Z" 
     } 
@@ -91,7 +91,7 @@ N/A
 { 
   "id": 2, 
   "title": "Updated Room Name", 
-  "status": "playing"
+  "status": "playing",
   "owner": "edfab9de-17c2-49ef-99cb-abfc159a1224", 
   "created": "2013-0411T00:32:29.673Z" 
 } 
