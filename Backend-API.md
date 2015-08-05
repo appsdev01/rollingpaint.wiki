@@ -1,6 +1,6 @@
-## Auth
+# Auth
 
-#### 사용자 등록
+### 사용자 등록
 ###### POST /register
 ##### Request Params
 ```json
@@ -11,7 +11,7 @@
 }
 ```
 
-#### 로그인
+### 로그인
 ###### POST /login
 ##### Request Params
 ```json
@@ -21,7 +21,7 @@
 }
 ```
 
-#### 로그아웃
+### 로그아웃
 ###### POST /logout
 ##### Request Params
 ```json
@@ -30,7 +30,7 @@ N/A
 
 # Room
 
-#### 방 목록
+### 방 목록
 ###### GET /rooms
 ##### Request Params
 ```json
@@ -64,7 +64,7 @@ N/A
 }
 ```
 
-#### 방 생성
+### 방 생성
 ##### POST /rooms
 ##### Request Params
 ```json
@@ -75,14 +75,14 @@ N/A
 }
 ```
 
-#### 방 참가
+### 방 참가
 ###### POST /rooms/{roomid}/{userid}
 ##### Request Params
 ```json
 N/A
 ```
 
-#### 방 나가기
+### 방 나가기
 ###### DELETE /rooms/{roomid}/{userid}
 ##### Request Params
 ```json
