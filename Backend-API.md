@@ -1,16 +1,84 @@
-# 인증
+# Auth
 
-| Name         | Method    | URI           | Parameters                                          |
-| :----------: |-----------|---------------|-----------------------------------------------------|
-| 사용자 등록   | POST      | /register     | ```{username:"", password:"", displayname:""}```    |
-| 로그인        | POST      | /login        | ```{username:"", password:""}```                    |
-| 로그아웃      | POST      | /logout       |                                                     |
+### 사용자 등록
+##### Verb
+POST
+##### URI
+/register
+##### Params
+```json
+{
+  "username": "",
+  "password": "",
+  "displayname": ""
+}
+```
+
+### 로그인
+##### Verb
+POST
+##### URI
+/login
+##### Params
+```json
+{
+  "username": "",
+  "password": ""
+}
+```
+
+### 로그아웃
+##### Verb
+POST
+##### URI
+/logout
+##### Params
+```json
+N/A
+```
 
 # Room
 
-| Name         | Method    | URI           | Parameters                                          |
-| :----------: |-----------|---------------|-----------------------------------------------------|
-| 방 목록      | GET      | /rooms         |                                                      |
-| 방 생성      | POST      | /rooms        | ```{title:"", capacity:""}```                        |
-| 방 참가      | POST      | /rooms/{roomid}/{userid} |                                           |
-| 방 퇴장      | DELETE    | /rooms/{roomid}/{userid} |                                           |
+### 방 목록
+##### Verb
+GET
+##### URI
+/rooms
+##### Params
+```json
+N/A
+```
+
+### 방 생성
+##### Verb
+POST
+##### URI
+/rooms
+##### Params
+```json
+{
+  "title": "",
+  "capacity": "",
+  "owner": ""
+}
+```
+
+### 방 참가
+##### Verb
+POST
+##### URI
+/rooms/{roomid}/{userid}
+##### Params
+```json
+N/A
+```
+
+### 방 나가기
+##### Verb
+DELETE
+##### URI
+/rooms/{roomid}/{userid}
+##### Params
+```json
+N/A
+```
