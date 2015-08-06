@@ -136,4 +136,11 @@ N/A
 ### 스케치북 업데이트
 
 
+# Rank
 
+### 순위 조회
+##### POST /ranks/{gameId}
+##### Request Params
+```json
+N/A
+```
