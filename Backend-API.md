@@ -2,7 +2,7 @@
 
 ### 사용자 등록
 ###### POST /register
-##### Request Params
+###### Request Params
 ```json
 {
   "username": "",
@@ -70,7 +70,7 @@ N/A
 }
 ```
 ##### Response Body
-```
+```json
 { 
   "id": 2, 
   "title": "New Playroom!", 
@@ -110,3 +110,30 @@ N/A
 ```json
 N/A
 ```
+
+# Word
+
+### 단어묶음 가져오기
+
+
+# Game
+
+### 게임 생성
+
+### 게임 준비
+
+### 게임 시작
+
+### 게임 종료
+
+
+# Sketchbook
+
+### 스케치북 생성
+
+### 스케치북 조회
+
+### 스케치북 업데이트
+
+
+
