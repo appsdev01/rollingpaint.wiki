@@ -7,7 +7,7 @@
 {
   "username": "",
   "password": "",
-  "displayname": ""
+  "email": ""
 }
 ```
 
@@ -16,7 +16,7 @@
 ##### Request Params
 ```json
 {
-  "username": "",
+  "email": "",
   "password": ""
 }
 ```
